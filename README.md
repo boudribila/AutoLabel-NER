@@ -1,6 +1,10 @@
 # AutoFactory-NER Labeling Tool for Manufacturing Systems
 AutoFactory-NER is a specialized application designed to streamline the annotation of named entities within requirement specifications for manufacturing systems. It is particularly valuable for researchers and engineers engaged in automating manufacturing processes through artificial intelligence. This tool aids in structuring textual data by identifying and classifying key components such as actuators, pre-actuators, and sensors.
 
+Below is a screenshot of the NER Labeling Tool's user interface, showcasing its features and functionality:
+
+![NER Labeler Interface](https://raw.githubusercontent.com/boudribila/AutoFactory-NER/refs/heads/main/screenshot_of_NER_Labeler_Interface.png?token=GHSAT0AAAAAAC7YZEZFYXPHFFV6WWQJIRPSZ6HIS3A)
+
 ## Key Features
 
 - **User-Friendly Interface:**
