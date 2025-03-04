@@ -3,7 +3,7 @@ AutoFactory-NER is a specialized application designed to streamline the annotati
 
 Below is a screenshot of the NER Labeling Tool's user interface, showcasing its features and functionality:
 
-![NER Labeler Interface](https://raw.githubusercontent.com/boudribila/AutoFactory-NER/refs/heads/main/screenshot_of_NER_Labeler_Interface.png?token=GHSAT0AAAAAAC7YZEZFYXPHFFV6WWQJIRPSZ6HIS3A)
+![NER Labeler Interface](https://github.com/user-attachments/assets/f961425c-a9d3-4c8f-ae05-a078f9c5f0cb)
 
 ## Key Features
 
