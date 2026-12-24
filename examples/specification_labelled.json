@@ -1,0 +1,53 @@
+{
+  "format": "autolabel-ner/2",
+  "version": "2.0.0",
+  "settings": {"language": "english", "split_lines": true},
+  "activity": {"seconds": 0, "actions": 6},
+  "schema": [
+    {"name": "ACTUATOR", "color": "#FFB3B0"},
+    {"name": "PREACTUATOR", "color": "#9CCFEA"},
+    {"name": "SENSOR", "color": "#93DE93"},
+    {"name": "EFFECTOR", "color": "#F7E57A"}
+  ],
+  "text": "The double-acting cylinder is controlled by a 5/2-way solenoid valve. The cylinder moves forward until it reaches the FL limit switch and then retracts to the BL limit switch.\n",
+  "labels": [
+    {"text": "double-acting cylinder", "start": 4, "end": 26, "label": "ACTUATOR", "token_start": 1, "token_end": 3, "token_count": 2},
+    {"text": "5/2-way solenoid valve", "start": 46, "end": 68, "label": "PREACTUATOR", "token_start": 7, "token_end": 10, "token_count": 3},
+    {"text": "cylinder", "start": 74, "end": 82, "label": "ACTUATOR", "token_start": 12, "token_end": 13, "token_count": 1},
+    {"text": "FL limit switch", "start": 118, "end": 133, "label": "SENSOR", "token_start": 19, "token_end": 22, "token_count": 3},
+    {"text": "BL limit switch", "start": 159, "end": 174, "label": "SENSOR", "token_start": 27, "token_end": 30, "token_count": 3}
+  ],
+  "tokens": [
+    {"text": "The", "start": 0, "end": 3, "sentence": 1, "tag": "O"},
+    {"text": "double-acting", "start": 4, "end": 17, "sentence": 1, "tag": "B-ACTUATOR"},
+    {"text": "cylinder", "start": 18, "end": 26, "sentence": 1, "tag": "I-ACTUATOR"},
+    {"text": "is", "start": 27, "end": 29, "sentence": 1, "tag": "O"},
+    {"text": "controlled", "start": 30, "end": 40, "sentence": 1, "tag": "O"},
+    {"text": "by", "start": 41, "end": 43, "sentence": 1, "tag": "O"},
+    {"text": "a", "start": 44, "end": 45, "sentence": 1, "tag": "O"},
+    {"text": "5/2-way", "start": 46, "end": 53, "sentence": 1, "tag": "B-PREACTUATOR"},
+    {"text": "solenoid", "start": 54, "end": 62, "sentence": 1, "tag": "I-PREACTUATOR"},
+    {"text": "valve", "start": 63, "end": 68, "sentence": 1, "tag": "I-PREACTUATOR"},
+    {"text": ".", "start": 68, "end": 69, "sentence": 1, "tag": "O"},
+    {"text": "The", "start": 70, "end": 73, "sentence": 2, "tag": "O"},
+    {"text": "cylinder", "start": 74, "end": 82, "sentence": 2, "tag": "B-ACTUATOR"},
+    {"text": "moves", "start": 83, "end": 88, "sentence": 2, "tag": "O"},
+    {"text": "forward", "start": 89, "end": 96, "sentence": 2, "tag": "O"},
+    {"text": "until", "start": 97, "end": 102, "sentence": 2, "tag": "O"},
+    {"text": "it", "start": 103, "end": 105, "sentence": 2, "tag": "O"},
+    {"text": "reaches", "start": 106, "end": 113, "sentence": 2, "tag": "O"},
+    {"text": "the", "start": 114, "end": 117, "sentence": 2, "tag": "O"},
+    {"text": "FL", "start": 118, "end": 120, "sentence": 2, "tag": "B-SENSOR"},
+    {"text": "limit", "start": 121, "end": 126, "sentence": 2, "tag": "I-SENSOR"},
+    {"text": "switch", "start": 127, "end": 133, "sentence": 2, "tag": "I-SENSOR"},
+    {"text": "and", "start": 134, "end": 137, "sentence": 2, "tag": "O"},
+    {"text": "then", "start": 138, "end": 142, "sentence": 2, "tag": "O"},
+    {"text": "retracts", "start": 143, "end": 151, "sentence": 2, "tag": "O"},
+    {"text": "to", "start": 152, "end": 154, "sentence": 2, "tag": "O"},
+    {"text": "the", "start": 155, "end": 158, "sentence": 2, "tag": "O"},
+    {"text": "BL", "start": 159, "end": 161, "sentence": 2, "tag": "B-SENSOR"},
+    {"text": "limit", "start": 162, "end": 167, "sentence": 2, "tag": "I-SENSOR"},
+    {"text": "switch", "start": 168, "end": 174, "sentence": 2, "tag": "I-SENSOR"},
+    {"text": ".", "start": 174, "end": 175, "sentence": 2, "tag": "O"}
+  ]
+}

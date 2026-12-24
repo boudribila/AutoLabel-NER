@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use AutoLabel-NER, please cite the article below."
+title: "AutoLabel-NER: offline annotation tool for Named Entity Recognition"
+type: software
+version: 2.0.0
+license: MIT
+repository-code: "https://github.com/boudribila/AutoLabel-NER"
+keywords: [named entity recognition, NER, text annotation, BIO tagging, dataset construction, NLP]
+authors:
+  - family-names: Boudribila
+    given-names: Abderrahmane
+  - family-names: Tajer
+    given-names: Abdelouahed
+  - family-names: Boulghasoul
+    given-names: Zakaria
+preferred-citation:
+  type: article
+  title: "AutoFactory dataset to support AI in manufacturing systems"
+  journal: "Data in Brief"
+  volume: 62
+  start: 111938
+  year: 2025
+  doi: 10.1016/j.dib.2025.111938
+  authors:
+    - family-names: Boudribila
+      given-names: Abderrahmane
+    - family-names: Tajer
+      given-names: Abdelouahed
+    - family-names: Boulghasoul
+      given-names: Zakaria

@@ -1,0 +1,1 @@
+The double-acting cylinder is controlled by a 5/2-way solenoid valve. The cylinder moves forward until it reaches the FL limit switch and then retracts to the BL limit switch.

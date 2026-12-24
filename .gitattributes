@@ -1,0 +1,4 @@
+*.png binary
+*.xlsx binary
+*.exe binary
+examples/* -text
